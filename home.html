@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Liftlyf | Simple Workout Tracker</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Segoe UI,Arial,sans-serif;
+    background:#0f172a;
+    color:white;
+    line-height:1.7;
+}
+
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:#111827;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 10%;
+    border-bottom:1px solid #1f2937;
+    z-index:1000;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#22c55e;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:30px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#22c55e;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:120px 10%;
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+}
+
+.hero h1{
+    font-size:64px;
+    margin-bottom:20px;
+}
+
+.hero h1 span{
+    color:#22c55e;
+}
+
+.hero p{
+    font-size:22px;
+    color:#cbd5e1;
+    max-width:750px;
+    margin:auto;
+}
+
+.button{
+    display:inline-block;
+    margin-top:40px;
+    background:#22c55e;
+    color:white;
+    padding:16px 34px;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.button:hover{
+    background:#16a34a;
+}
+
+section{
+    padding:90px 10%;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:50px;
+    font-size:40px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:#1e293b;
+    padding:30px;
+    border-radius:12px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    color:#22c55e;
+    margin-bottom:15px;
+}
+
+.about{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+    font-size:19px;
+    color:#d1d5db;
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact p{
+    margin:12px;
+    font-size:18px;
+}
+
+footer{
+    text-align:center;
+    padding:35px;
+    background:#111827;
+    color:#9ca3af;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:46px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+nav{
+    flex-direction:column;
+    gap:15px;
+}
+
+nav ul{
+    gap:18px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">Liftlyf</div>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#features">Features</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+<section class="hero" id="home">
+
+<div>
+
+<h1>Train Smarter.<br><span>Lift Better.</span></h1>
+
+<p>
+
+Liftlyf is a clean and simple workout tracker built for lifters.
+Track your workouts, monitor your progress, organize your exercises,
+and focus on getting stronger without unnecessary complexity.
+
+</p>
+
+<a class="button" href="#">
+Coming Soon on Google Play
+</a>
+
+</div>
+
+</section>
+
+<section id="features">
+
+<h2>Features</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🏋 Workout Logging</h3>
+<p>
+Quickly record sets, reps and weight for every workout.
+</p>
+</div>
+
+<div class="card">
+<h3>📈 Progress Tracking</h3>
+<p>
+Monitor your strength improvements over time and never lose your workout history.
+</p>
+</div>
+
+<div class="card">
+<h3>☁ Cloud Sync</h3>
+<p>
+Securely sync your workouts across devices with your Liftlyf account.
+</p>
+</div>
+
+<div class="card">
+<h3>⚡ Simple Design</h3>
+<p>
+Designed to stay out of your way so you can focus on training instead of navigating menus.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2>About Liftlyf</h2>
+
+<div class="about">
+
+<p>
+
+Liftlyf was created with one goal: build the workout tracker we wanted to use ourselves.
+
+Many fitness apps become cluttered with subscriptions, social feeds,
+and features that distract from training.
+
+Liftlyf focuses on what matters—logging workouts, tracking progress,
+and helping you stay consistent in the gym.
+
+</p>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact</h2>
+
+<div class="contact">
+
+<p>Email</p>
+
+<p>
+<a style="color:#22c55e;text-decoration:none;"
+href="mailto:pradhanvikas11@gmail.com">
+pradhanvikas11@gmail.com
+</a>
+</p>
+
+<p>
+Made with ❤️ by Vikas Pradhan
+</p>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Liftlyf. All rights reserved.
+
+</footer>
+
+</body>
+</html>
